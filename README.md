@@ -1,11 +1,11 @@
-# 🐳 Your First Docker Container: A Hands-on Containerization Lab
+# Your First Docker Container: A Hands-on Containerization Lab
 
 ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-Alpine-FCC624?logo=linux&logoColor=black)
 ![NGINX](https://img.shields.io/badge/Web_Server-NGINX-009639?logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Version_Control-Git-F05032?logo=git&logoColor=white)
 
-## 📌 Project Overview
+## Project Overview
 
 This project documents my hands-on journey learning Docker fundamentals and container management.
 
@@ -13,7 +13,7 @@ The lab covers creating and running containers, understanding container lifecycl
 
 The objective is to understand how Docker works in practice and build a foundation for containerizing real-world applications.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Docker:** Containerization platform.
 - **Alpine Linux:** Lightweight Linux distribution used as a Docker image.
@@ -24,7 +24,7 @@ The objective is to understand how Docker works in practice and build a foundati
 
 ---
 
-# 🚀 Step 1: Create Your First Container
+# Step 1: Create Your First Container
 
 ## 1.1 Create the Project Directory and Initialize Git
 
@@ -85,7 +85,7 @@ Exit code `0` indicates that the command completed successfully.
 
 ---
 
-# 🔄 Step 2: Understand the Docker Container Lifecycle
+# Step 2: Understand the Docker Container Lifecycle
 
 This step demonstrates how containers move between running and stopped states.
 
@@ -347,7 +347,7 @@ Press `Ctrl + C` to stop following the logs.
 
 ---
 
-# 💻 Step 6: Executing Commands Inside a Running Container
+# Step 6: Executing Commands Inside a Running Container
 
 Docker provides the `exec` command to run additional processes inside an existing running container.
 
@@ -431,7 +431,7 @@ The NGINX image remains cached locally for future use.
 
 ---
 
-# 📦 Step 7: Document and Push the Project to GitHub
+# Step 7: Document and Push the Project to GitHub
 
 The final step is to document the practical work and publish the repository.
 
@@ -534,7 +534,7 @@ GitHub authentication may require SSH or a personal access token. You can also u
 
 ---
 
-# 📚 Docker Commands Reference
+# Docker Commands Reference
 
 The following commands summarize the most important concepts covered in this lab.
 
@@ -556,7 +556,7 @@ The following commands summarize the most important concepts covered in this lab
 
 ---
 
-# 🎯 Key Concepts Learned
+# Key Concepts Learned
 
 Through this practical exercise, I gained experience with:
 
@@ -571,7 +571,7 @@ Through this practical exercise, I gained experience with:
 
 ---
 
-# 🔧 Troubleshooting
+# Troubleshooting
 
 ## Docker Daemon Not Running
 
@@ -635,7 +635,7 @@ git status
 
 ---
 
-# 🏁 Conclusion
+# Conclusion
 
 This lab provided practical experience with Docker fundamentals, from running a simple Alpine Linux container to deploying an NGINX web server inside a container.
 
@@ -647,7 +647,7 @@ Move from running existing Docker images to building custom Docker images using 
 
 ---
 
-## 👨‍💻 Project Information
+## Project Information
 
 | Detail | Description |
 |:---|:---|
